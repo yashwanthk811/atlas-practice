@@ -10,7 +10,7 @@ def select_tasks(tasks, mode="incomplete"):
     if mode == "all":
         return list(tasks)
     if mode == "incomplete":
-        return [task for task in tasks if not task["done"]]
+        return [task for task in tasks if task["priority"] == "high"]
     raise ValueError("Unknown mode")
 
 
