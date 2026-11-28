@@ -1,4 +1,3 @@
-# Atlas supplied fix: default/incomplete selection is corrected.
 TASKS = [
     {"title": "Read brief", "done": True},
     {"title": "Write plan", "done": False},
